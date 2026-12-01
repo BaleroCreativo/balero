@@ -39,18 +39,20 @@ def calendar():
     h+='</div></div>'
     return h
 dic=[
- (GRID+solid(1,'#B9A3E8')+chip('PREPARA TU WHATSAPP')+big('DICIEMBRE',280,110)+big('NO ESPERA.',400,100)+calendar()+
-  '<div style="position:absolute;left:86px;top:1330px"></div>', FD),
+ (GRID+solid(1,'#B9A3E8')+chip('PREPARA TU WHATSAPP')+big('DICIEMBRE',280,110)+big('NO ESPERA.',400,100)+
+  serif('4 cosas para dejar listas.',530,56)+calendar()+
+  '<div style="position:absolute;left:86px;top:1268px;font:700 30px Source Sans Pro;display:flex;align-items:center;gap:14px"><span style="display:inline-block;width:34px;height:34px;background:#FFD23F;border:3px solid #151316;border-radius:9px"></span>24, 25 y 31: fechas de cierre</div>', FD),
  (GRID+chip('1 · AUSENCIA')+title('Un mensaje','de '+hl('ausencia.'),100)+body3('Si no vas a contestar un día, avisa cuándo vuelves.',590)+
-  wb(86,780,908,'Hola, gracias por escribir. Estamos fuera del [día] al [día] y te contestamos el [día]. ¿Me dejas tu nombre y qué necesitas?','out',fs=42)+sticker('Ejemplo',700,1110,-3), F),
- (GRID+chip('2 · HORARIO')+title('Avisa tu',hl('horario.'))+body3('Ponlo en cada lugar donde te encuentran.',590)+
-  row3(780,'1','Bio de Instagram',150)+row3(960,'2','Ficha de Google',150)+row3(1140,'3','Descripción de WhatsApp Business',150,fs=38), F),
+  wb(86,780,620,'Hola, ¿están abiertos hoy?','in',fs=40)+
+  wb(86,940,908,'Hola, gracias por escribir. Estamos fuera del [día] al [día] y te contestamos el [día]. ¿Me dejas tu nombre y qué necesitas?','out',fs=44)+sticker('Ejemplo',780,842,-3), F),
+ (GRID+solid(3,'#B9A3E8')+chip('2 · HORARIO')+title('Avisa tu',hl('horario.'))+body3('Ponlo en cada lugar donde te encuentran.',590)+
+  row3(740,'1','Bio de Instagram',160)+row3(930,'2','Ficha de Google',160)+row3(1120,'3','Descripción de WhatsApp Business',160,fs=38), F),
  (GRID+chip('3 · RESPUESTAS RÁPIDAS')+title('Deja respuestas',hl('guardadas.'))+body3('Para las preguntas que más se repiten.',590)+
-  tpl(680,'HORARIO','Atendemos de [hora] a [hora].')+tpl(890,'UBICACIÓN','Estamos en [colonia], [ciudad].','#FFF6CF')+tpl(1100,'PRECIOS','Te paso la cotización con [dato].'), foot('Ejemplos ilustrativos')),
+  tpl(680,'HORARIO','Atendemos de [hora] a [hora].')+tpl(890,'UBICACIÓN','Estamos en [colonia], [ciudad].')+tpl(1100,'PRECIOS','Te paso la cotización con [dato].'), foot('Ejemplos ilustrativos')),
  (GRID+chip('4 · RESPONSABLE')+title('Quién contesta','cada '+hl('día.'),90)+body3('Anota un nombre por día, también en fines de semana.',590)+
-  row3(760,'L','Lunes a viernes: ______',116)+row3(890,'S','Sábado: ______',116)+row3(1020,'D','Domingo: ______',116)+row3(1150,'F','Festivos: ______',116), F),
- (dk(6,5)+tapedk(6)+big('PREPARA TU',280,96)+big('WHATSAPP',390,110)+serif('<span style="background:#FFD23F;padding:0 20px">antes del 24.</span>',520,110)+
-  bodyc('Y si quieres que lo revisemos juntos, escríbenos.',720)+tape('Diagnóstico gratis de 15 minutos',900)+bodyc('Escríbenos por mensaje directo.',1060), FOOT),
+  row3(760,'L','Lunes a viernes: ____________',116)+row3(890,'S','Sábado: ____________',116)+row3(1020,'D','Domingo: ____________',116)+row3(1150,'F','Festivos: ____________',116), F),
+ (dk(6,5)+tapedk(6)+'<style>#s6 .arrow{display:none}</style>'+big('PREPARA TU',300,100)+big('WHATSAPP',415,114)+serif('<span style="background:#FFD23F;padding:0 20px">antes del 24.</span>',560,116)+
+  bodyc('Y si quieres que lo revisemos juntos, escríbenos.',800)+tape('Diagnóstico gratis de 15 minutos',990)+bodyc('Escríbenos por mensaje directo.',1150), FOOT),
 ]
 
 # ============ C · 4 FUGAS SILENCIOSAS (mié 2) ============
