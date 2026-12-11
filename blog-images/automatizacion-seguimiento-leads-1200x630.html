@@ -1,35 +1,40 @@
 <!doctype html>
 <html lang="es"><head><meta charset="utf-8">
 <title>Automatización del seguimiento de leads – Balero Creativo</title>
-<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@800;900&family=Instrument+Serif:ital@0;1&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@1,500&family=Poppins:wght@400;700;800&display=swap" rel="stylesheet">
 <style>
 :root{--bg:#F7F5F0;--ink:#171417;--muted:#6B6572;--lila:#B9A2E8}
 *{box-sizing:border-box;margin:0;padding:0}
 html,body{width:1200px;height:630px;background:var(--bg)}
-.card{position:relative;width:1200px;height:630px;overflow:hidden;background:var(--bg)}
+.card{position:relative;width:1200px;height:630px;overflow:hidden;background:var(--bg);font-family:'Poppins',sans-serif}
 /* decorativo: puede llegar a los bordes */
-.blob{position:absolute;left:50%;top:50%;width:760px;height:760px;margin:-390px 0 0 -380px;border-radius:50%;background:var(--lila);opacity:.16}
-/* contenido esencial: franja central de 630px (x 285–915) */
-.col{position:absolute;left:285px;top:0;width:630px;height:630px;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:30px 0}
-.eyebrow{font:800 16px/1 'Archivo',sans-serif;letter-spacing:.3em;text-transform:uppercase;color:var(--ink);padding:0 0 9px .3em;border-bottom:4px solid var(--lila);margin-bottom:22px}
-h1{color:var(--ink);font-weight:400}
-h1 .a{display:block;font:italic 400 58px/1.02 'Instrument Serif',serif;letter-spacing:-.02em}
-h1 .b{display:block;margin-top:4px;font:900 40px/1.06 'Archivo',sans-serif;letter-spacing:-.035em;text-transform:uppercase}
-h1 .hl{display:block;margin-top:12px}
-h1 .hl span{display:inline-block;background:var(--lila);color:var(--ink);padding:2px 14px 6px;font:italic 400 33px/1.08 'Instrument Serif',serif;letter-spacing:-.01em}
-.sub{margin-top:18px;width:560px;text-wrap:balance;font:400 19px/1.38 'Source Sans 3',sans-serif;color:var(--muted)}
-.ill{margin-top:34px;display:block}
-.brand{margin-top:22px;display:flex;align-items:center;gap:10px;font:600 16px/1 'Source Sans 3',sans-serif;color:var(--muted)}
-.brand img{height:30px}
+.blob{position:absolute;left:748px;top:315px;width:620px;height:620px;margin:-310px 0 0 -310px;border-radius:50%;background:#EDE7FA;filter:blur(28px)}
+/* franja segura: x 320 → 880 (560px) */
+.strip{position:absolute;left:320px;top:0;width:560px;height:630px;display:flex;align-items:center;gap:22px;padding-bottom:30px}
+.txt{width:335px;flex:none}
+.kicker{font:700 12.5px/1 'Poppins';letter-spacing:2px;text-transform:uppercase;color:var(--ink)}
+.bar{width:40px;height:4px;background:var(--lila);margin:9px 0 16px}
+h1{font-weight:400;font-size:26.5px;line-height:1.23;color:var(--ink)}
+h1 i{font:italic 500 26.5px/1.23 'Playfair Display',serif}
+h1 b{font:800 26.5px/1.23 'Poppins';text-transform:uppercase;letter-spacing:-.01em}
+h1 .hl{display:inline;background:var(--lila);padding:1px 6px;-webkit-box-decoration-break:clone;box-decoration-break:clone;font:italic 500 22px/1.55 'Playfair Display',serif}
+.hlw{display:block;margin-top:8px;line-height:1.55}
+.sub{margin-top:14px;font:400 14px/1.45 'Poppins';color:var(--muted)}
+.ill{flex:none;display:block}
+.ft{position:absolute;left:0;right:0;bottom:30px;display:flex;justify-content:center;align-items:center;gap:8px;font:700 14px/1 'Poppins';color:var(--muted)}
+.ft img{height:24px}
 </style></head><body>
 <div class="card">
   <div class="blob"></div>
-  <div class="col">
-    <div class="eyebrow">Seguimiento comercial</div>
-    <h1><span class="a">Automatización del</span><span class="b">seguimiento de leads</span><span class="hl"><span>qué automatizar y qué no.</span></span></h1>
-    <p class="sub">La parte mecánica se automatiza. La conversación que de verdad cierra ventas, no.</p>
-    <svg class="ill" viewBox="0 0 630 130" width="590" height="122" xmlns="http://www.w3.org/2000/svg"><path d="M381.3 58.2 L391.8 61.2 L391.8 70.8 L381.3 73.8 L379.4 80.9 L387.0 88.7 L382.2 97.1 L371.6 94.4 L366.4 99.6 L369.1 110.2 L360.7 115.0 L352.9 107.4 L345.8 109.3 L342.8 119.8 L333.2 119.8 L330.2 109.3 L323.1 107.4 L315.3 115.0 L306.9 110.2 L309.6 99.6 L304.4 94.4 L293.8 97.1 L289.0 88.7 L296.6 80.9 L294.7 73.8 L284.2 70.8 L284.2 61.2 L294.7 58.2 L296.6 51.1 L289.0 43.3 L293.8 34.9 L304.4 37.6 L309.6 32.4 L306.9 21.8 L315.3 17.0 L323.1 24.6 L330.2 22.7 L333.2 12.2 L342.8 12.2 L345.8 22.7 L352.9 24.6 L360.7 17.0 L369.1 21.8 L366.4 32.4 L371.6 37.6 L382.2 34.9 L387.0 43.3 L379.4 51.1 Z" fill="#171417" stroke="#171417" stroke-width="3.5" stroke-linejoin="round"/><circle cx="338" cy="66" r="15" fill="#F7F5F0" stroke="#6B6572" stroke-width="3"/><path d="M288.0 85.6 L295.8 90.0 L293.5 98.7 L284.6 98.9 L280.7 104.1 L283.1 112.7 L275.3 117.3 L268.9 111.1 L262.4 112.0 L258.0 119.8 L249.3 117.5 L249.1 108.6 L243.9 104.7 L235.3 107.1 L230.7 99.3 L236.9 92.9 L236.0 86.4 L228.2 82.0 L230.5 73.3 L239.4 73.1 L243.3 67.9 L240.9 59.3 L248.7 54.7 L255.1 60.9 L261.6 60.0 L266.0 52.2 L274.7 54.5 L274.9 63.4 L280.1 67.3 L288.7 64.9 L293.3 72.7 L287.1 79.1 Z" fill="#B9A2E8" stroke="#171417" stroke-width="3.5" stroke-linejoin="round"/><circle cx="262" cy="86" r="9" fill="#F7F5F0" stroke="#171417" stroke-width="3"/><g transform="rotate(-3 98 70)"><rect x="4" y="42" width="196" height="64" rx="14" fill="#171417" opacity=".1"/><rect x="0" y="36" width="196" height="64" rx="14" fill="#fff" stroke="#171417" stroke-width="3.2"/><circle cx="32" cy="68" r="16" fill="#B9A2E8" stroke="#171417" stroke-width="2.8"/><path d="M24.5 68 l6 6 l10 -12" fill="none" stroke="#171417" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><text x="58" y="63" font-family="Archivo,sans-serif" font-weight="800" font-size="15" fill="#171417">Recordatorios</text><text x="58" y="83" font-family="Archivo,sans-serif" font-weight="800" font-size="15" fill="#171417">y reportes</text></g><g transform="rotate(3 532 70)"><rect x="434" y="38" width="196" height="64" rx="14" fill="#171417"/><circle cx="466" cy="70" r="16" fill="#B9A2E8" stroke="#F7F5F0" stroke-width="2.8"/><path d="M459 63 l14 14 M473 63 l-14 14" stroke="#171417" stroke-width="4" stroke-linecap="round"/><text x="492" y="65" font-family="Archivo,sans-serif" font-weight="800" font-size="15" fill="#fff">Objeciones</text><text x="492" y="85" font-family="Archivo,sans-serif" font-weight="800" font-size="15" fill="#fff">y cierre</text></g></svg>
-    <div class="brand"><img src="assets/balero-isotipo-negro.png" alt=""><span>Balero Creativo</span></div>
+  <div class="strip">
+    <div class="txt">
+      <div class="kicker">Seguimiento comercial</div>
+      <div class="bar"></div>
+      <h1><i>Automatización del</i> <b>seguimiento de leads</b><span class="hlw"><span class="hl">qué automatizar y qué no.</span></span></h1>
+      <p class="sub">La parte mecánica se automatiza. La conversación que de verdad cierra ventas, no.</p>
+    </div>
+    <svg class="ill" viewBox="0 0 203 372" width="203" height="372" xmlns="http://www.w3.org/2000/svg"><g transform="rotate(-2 100 20)"><rect x="3" y="3" width="196" height="38" rx="9" fill="#171417" opacity=".1"/><rect x="2" y="0" width="196" height="38" rx="9" fill="#fff" stroke="#171417" stroke-width="2.4"/><circle cx="22" cy="19" r="9.5" fill="#B9A2E8" stroke="#171417" stroke-width="2"/><path d="M17.5 19 l3.5 3.5 l6 -7.5" fill="none" stroke="#171417" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/><text x="38" y="16" font-family="Poppins,sans-serif" font-weight="700" font-size="10.5" fill="#171417">Recordatorios</text><text x="38" y="29" font-family="Poppins,sans-serif" font-weight="700" font-size="10.5" fill="#171417">y reportes</text></g><path d="M182.8 136.2 L200.6 141.6 L200.6 158.4 L182.8 163.8 L179.4 176.4 L192.2 190.0 L183.7 204.6 L165.6 200.3 L156.3 209.6 L160.6 227.7 L146.0 236.2 L132.4 223.4 L119.8 226.8 L114.4 244.6 L97.6 244.6 L92.2 226.8 L79.6 223.4 L66.0 236.2 L51.4 227.7 L55.7 209.6 L46.4 200.3 L28.3 204.6 L19.8 190.0 L32.6 176.4 L29.2 163.8 L11.4 158.4 L11.4 141.6 L29.2 136.2 L32.6 123.6 L19.8 110.0 L28.3 95.4 L46.4 99.7 L55.7 90.4 L51.4 72.3 L66.0 63.8 L79.6 76.6 L92.2 73.2 L97.6 55.4 L114.4 55.4 L119.8 73.2 L132.4 76.6 L146.0 63.8 L160.6 72.3 L156.3 90.4 L165.6 99.7 L183.7 95.4 L192.2 110.0 L179.4 123.6 Z" fill="#171417" stroke="#171417" stroke-width="3.5" stroke-linejoin="round"/><circle cx="106" cy="150" r="26" fill="#F7F5F0" stroke="#6B6572" stroke-width="3"/><path d="M112.9 258.9 L124.9 265.9 L121.7 281.3 L108.0 283.2 L101.4 292.9 L104.9 306.4 L91.8 315.1 L80.7 306.6 L69.1 308.9 L62.1 320.9 L46.7 317.7 L44.8 304.0 L35.1 297.4 L21.6 300.9 L12.9 287.8 L21.4 276.7 L19.1 265.1 L7.1 258.1 L10.3 242.7 L24.0 240.8 L30.6 231.1 L27.1 217.6 L40.2 208.9 L51.3 217.4 L62.9 215.1 L69.9 203.1 L85.3 206.3 L87.2 220.0 L96.9 226.6 L110.4 223.1 L119.1 236.2 L110.6 247.3 Z" fill="#B9A2E8" stroke="#171417" stroke-width="3.5" stroke-linejoin="round"/><circle cx="66" cy="262" r="15" fill="#F7F5F0" stroke="#171417" stroke-width="3"/><g transform="rotate(2 100 350)"><rect x="4" y="330" width="196" height="38" rx="9" fill="#171417"/><circle cx="24" cy="349" r="9.5" fill="#B9A2E8" stroke="#F7F5F0" stroke-width="2"/><path d="M19.8 344.8 l8.4 8.4 M28.2 344.8 l-8.4 8.4" stroke="#171417" stroke-width="2.6" stroke-linecap="round"/><text x="40" y="346" font-family="Poppins,sans-serif" font-weight="700" font-size="10.5" fill="#fff">Objeciones</text><text x="40" y="359" font-family="Poppins,sans-serif" font-weight="700" font-size="10.5" fill="#fff">y cierre</text></g></svg>
   </div>
+  <div class="ft"><img src="assets/balero-isotipo-negro.png" alt=""><span>Balero Creativo</span></div>
 </div>
 </body></html>
